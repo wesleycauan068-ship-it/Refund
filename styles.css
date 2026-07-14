@@ -130,3 +130,21 @@ select:focus {
 .inputs-row fieldset:last-child input {
   max-width: 154px;
 }
+
+form button {
+  height: 3rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-size: 0.87rem;
+  color: #ffffff;
+  background-color: #1f8459;
+  font-weight: 700;
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 2rem;
+}
+
+button:hover {
+  background-color: #2cb178;
+}
