@@ -114,3 +114,19 @@ input:focus,
 select:focus {
   border: 1.5px solid #1f8459;
 }
+
+.inputs-row {
+  display: flex;
+  flex: 1;
+
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.inputs-row fieldset:first-child {
+  flex: 1;
+}
+
+.inputs-row fieldset:last-child input {
+  max-width: 154px;
+}
