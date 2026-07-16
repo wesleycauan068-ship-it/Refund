@@ -202,11 +202,10 @@ aside ul {
   list-style: none;
   display: flex;
   flex-direction: column;
-  flex: 1;
   gap: 1rem;
 
-  max-width: 310px;
-  min-width: 310px;
+  max-height: 310px;
+  min-height: 310px;
 
   overflow-y: scroll;
 }
